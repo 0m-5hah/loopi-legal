@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Copy your Loopi code</title>
+<link rel="icon" href="/assets/favicon.png">
+<style>
+  @font-face { font-family: Fredoka; src: url(/assets/fonts/fredoka.woff2) format('woff2'); font-weight: 500 700; font-display: swap; }
+  @font-face { font-family: Nunito; src: url(/assets/fonts/nunito.woff2) format('woff2'); font-weight: 400 800; font-display: swap; }
+  @font-face { font-family: 'JetBrains Mono'; src: url(/assets/fonts/jetbrains-mono.woff2) format('woff2'); font-weight: 400 700; font-display: swap; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #FBF8F3; color: #14132A; font-family: Nunito, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  main { width: min(420px, calc(100% - 40px)); text-align: center; }
+  img { width: 168px; height: auto; }
+  .code { margin: 28px 0 8px; font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 34px; font-weight: 700; letter-spacing: 3px; }
+  p { margin: 0; color: #5d5a78; font-size: 16px; line-height: 1.5; }
+  button { margin-top: 22px; border: 0; background: #14132A; color: #FBF8F3; font: 800 16px/1 Nunito, 'Segoe UI', Helvetica, Arial, sans-serif; border-radius: 999px; padding: 14px 22px; cursor: pointer; }
+  button.done { background: #0E9C78; }
+</style>
+</head>
+<body>
+<main>
+  <img src="/email/wordmark.png" alt="loopi">
+  <div class="code" id="code"></div>
+  <p id="note">This code works for 5 minutes. Paste it into Loopi.</p>
+  <button type="button" id="copy">Copy code</button>
+</main>
+<script>
+  var code = (new URLSearchParams(location.search).get('c') || '').replace(/\D/g, '');
+  var el = document.getElementById('code');
+  var note = document.getElementById('note');
+  var button = document.getElementById('copy');
+  if (!code) {
+    el.textContent = '—';
+    note.textContent = 'This link does not include a code. Use the code in the email.';
+    button.hidden = true;
+  } else {
+    el.textContent = code;
+    button.addEventListener('click', function () {
+      var done = function () {
+        button.textContent = 'Copied';
+        button.className = 'done';
+        note.textContent = 'Copied. Go back to Loopi and paste it in. It works for 5 minutes.';
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(done, select);
+      } else {
+        select();
+      }
+      function select() {
+        var range = document.createRange();
+        range.selectNodeContents(el);
+        var sel = getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        try { document.execCommand('copy'); } catch (e) {}
+        done();
+      }
+    });
+  }
+</script>
+</body>
+</html>
