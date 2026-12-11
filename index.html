@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Loopi: Learn to Code</title>
-  <meta name="description" content="Learn to think in code. Plan, assemble, debug, predict and write in C#, Python, JavaScript and SQL. Every lesson is free.">
+  <meta name="description" content="Learn to think in code with C# and Python. Plan, assemble, debug, predict and write real code in short lessons. Every lesson is free.">
   <link rel="canonical" href="https://learnloopi.com/">
   <meta name="theme-color" content="#FBF8F3" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#14132A" media="(prefers-color-scheme: dark)">
@@ -24,6 +24,19 @@
   <link rel="preload" href="assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Loopi: Learn to Code",
+    "url": "https://learnloopi.com/",
+    "description": "Learn to code with C# and Python in short lessons: plan, assemble, debug, predict and write real code. Every lesson is free.",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "iOS, Android",
+    "image": "https://learnloopi.com/assets/og-image.png",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -33,7 +46,7 @@
       <a class="brand" href="./" aria-label="Loopi home"><img src="assets/logo.svg" alt="loopi" width="500" height="290"></a>
       <nav class="site-nav" aria-label="Main">
         <a class="optional" href="#how">How it works</a>
-        <a class="optional" href="#languages">Languages</a>
+        <a class="optional" href="#courses">Courses</a>
         <a href="support/">Support</a>
       </nav>
     </div>
@@ -120,35 +133,134 @@
       </div>
     </section>
 
-    <section class="section" id="languages" aria-labelledby="languages-title">
+    <section class="section" id="courses" aria-labelledby="courses-title">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Languages</p>
-          <h2 id="languages-title">Pick a language</h2>
-          <p>Each one keeps its own progress, so you can switch whenever you like. C++ and HTML/CSS come after these.</p>
+          <p class="eyebrow">Courses</p>
+          <h2 id="courses-title">Start with C# or Python</h2>
+          <p>Each language is a track of courses that builds on the last. They keep separate progress, so you can switch whenever you like.</p>
         </div>
-        <ul class="langs">
-          <li class="lang">
-            <span class="glyph" style="background:#6C4BFF" aria-hidden="true">C#</span>
-            <h3>C#</h3>
+
+        <ul class="stats" aria-label="Loopi in numbers">
+          <li><b>33</b> levels</li>
+          <li><b>500+</b> challenges</li>
+          <li><b>5</b> ways to practise</li>
+        </ul>
+
+        <h3 class="group-title">C# and .NET</h3>
+        <ul class="courses">
+          <li class="course">
+            <img src="assets/courses/csharp-basics.jpg" alt="" width="1024" height="444" loading="lazy">
+            <div>
+              <p class="meta">Beginner · Levels 1–5</p>
+              <h4>C# basics</h4>
+              <p>Variables, input, loops, methods and collections.</p>
+            </div>
           </li>
-          <li class="lang">
-            <span class="glyph" style="background:#1B6FCC" aria-hidden="true">py</span>
-            <h3>Python</h3>
+          <li class="course">
+            <img src="assets/courses/csharp-objects.jpg" alt="" width="1024" height="444" loading="lazy">
+            <div>
+              <p class="meta">Intermediate · Levels 6–10</p>
+              <h4>Object-oriented C#</h4>
+              <p>Classes, interfaces, exceptions, LINQ and async.</p>
+            </div>
           </li>
-          <li class="lang">
-            <span class="glyph" style="background:#FFB627;color:#1C1B2E" aria-hidden="true">JS</span>
-            <h3>JavaScript</h3>
+          <li class="course">
+            <img src="assets/courses/aspnet-apis.jpg" alt="" width="1024" height="444" loading="lazy">
+            <div>
+              <p class="meta">Advanced · Levels 11–18</p>
+              <h4>Web APIs with ASP.NET Core</h4>
+              <p>Projects, DI, REST, EF Core, auth, tests and Azure.</p>
+            </div>
           </li>
-          <li class="lang">
-            <span class="glyph" style="background:#08785B" aria-hidden="true">SQL</span>
-            <h3>SQL</h3>
+        </ul>
+
+        <h3 class="group-title">Python</h3>
+        <ul class="courses">
+          <li class="course">
+            <img src="assets/courses/python.jpg" alt="" width="1024" height="444" loading="lazy">
+            <div>
+              <p class="meta">Beginner · Levels 1–5</p>
+              <h4>Python basics</h4>
+              <p>Variables, f-strings, conditions, loops, functions and lists.</p>
+            </div>
+          </li>
+          <li class="course">
+            <img src="assets/courses/python-data.jpg" alt="" width="1024" height="444" loading="lazy">
+            <div>
+              <p class="meta">Intermediate · Levels 6–10</p>
+              <h4>Working with data</h4>
+              <p>Dictionaries, rows of records, sorting, the top row and cleaning up text.</p>
+            </div>
+          </li>
+          <li class="course">
+            <img src="assets/courses/python-programs.jpg" alt="" width="1024" height="444" loading="lazy">
+            <div>
+              <p class="meta">Intermediate · Levels 11–15</p>
+              <h4>Building bigger programs</h4>
+              <p>Catch errors, ask again until the input is right, make your own objects and use import.</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="next">
+          <h3 class="group-title">Coming next</h3>
+          <ul class="chips" aria-label="Coming next">
+            <li>JavaScript</li>
+            <li>SQL</li>
+            <li>HTML &amp; CSS</li>
+            <li>C++</li>
+            <li>How AI works</li>
+            <li>AI apps with Python</li>
+            <li>AI in .NET apps</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band" id="inside" aria-labelledby="inside-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Inside the app</p>
+          <h2 id="inside-title">Built to help it stick</h2>
+          <p>Short lessons, with the explanations ready when you want them.</p>
+        </div>
+        <ul class="features">
+          <li>
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5"/><path d="m16 7 5 5-5 5"/><path d="m14 4-4 16"/></svg></span>
+            <h3>Your code really runs</h3>
+            <p>The app runs what you write and checks the result, so a different correct answer still passes.</p>
+          </li>
+          <li>
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4v16"/><path d="m10 7 9 5-9 5Z"/></svg></span>
+            <h3>Line-by-line walkthroughs</h3>
+            <p>Step through a program one line at a time and watch what each line does.</p>
+          </li>
+          <li>
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4Z"/></svg></span>
+            <h3>Explain this line</h3>
+            <p>Tap a line for a plain explanation. Bookmark it, and it lands in a notebook kept on your phone.</p>
+          </li>
+          <li>
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><circle cx="12" cy="16.5" r="0.6" fill="currentColor"/></svg></span>
+            <h3>Wrong answers explain themselves</h3>
+            <p>Every wrong option names the mistake behind it, so you learn why it fails.</p>
+          </li>
+          <li>
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 4v5h-5"/></svg></span>
+            <h3>Practise what you keep missing</h3>
+            <p>Review collects the mistakes you repeat and the topics that need work, then sends you to practise them.</p>
+          </li>
+          <li>
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M4 21V5"/><path d="M9 8h6"/></svg></span>
+            <h3>A short guide before each level</h3>
+            <p>Short chapters and a quiz come first, so a new topic never starts cold.</p>
           </li>
         </ul>
       </div>
     </section>
 
-    <section class="section band" aria-labelledby="details-title">
+    <section class="section" aria-labelledby="details-title">
       <div class="wrap fair">
         <img src="assets/scene-lives.svg" alt="Loopi cheering under his five lives." width="400" height="400" loading="lazy">
         <div>

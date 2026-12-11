@@ -553,6 +553,148 @@ code {
   color: var(--link);
 }
 
+/* Courses */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0 0 2.5rem;
+  padding: 0;
+}
+.stats li {
+  padding: 0.6rem 1.1rem;
+  border-radius: 999px;
+  background: var(--violet-soft);
+  color: var(--link);
+  font: 700 1rem var(--ui);
+}
+.stats b {
+  font: 600 1.35rem var(--display);
+  margin-right: 0.15rem;
+}
+.group-title {
+  font-size: 1.5rem;
+  margin: 0 0 1rem;
+}
+.courses {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  list-style: none;
+  margin: 0 0 2.75rem;
+  padding: 0;
+}
+@media (max-width: 980px) {
+  .courses {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 640px) {
+  .courses {
+    grid-template-columns: 1fr;
+  }
+}
+.course {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+.course img {
+  width: 100%;
+  aspect-ratio: 1024 / 444;
+  object-fit: cover;
+  background: var(--surface-alt);
+}
+.course > div {
+  padding: 1rem 1.25rem 1.35rem;
+}
+.course .meta {
+  margin: 0 0 0.35rem;
+  font: 800 0.75rem var(--ui);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+.course h4 {
+  margin: 0 0 0.35rem;
+  font: 600 1.3rem/1.2 var(--display);
+}
+.course p:not(.meta) {
+  margin: 0;
+  color: var(--text-dim);
+}
+.next .group-title {
+  margin-bottom: 0.75rem;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.chips li {
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px dashed var(--border);
+  color: var(--text-dim);
+  font: 700 0.95rem var(--ui);
+}
+
+/* Inside the app */
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+@media (max-width: 980px) {
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 640px) {
+  .features {
+    grid-template-columns: 1fr;
+  }
+}
+.features li {
+  padding: 1.35rem 1.35rem 1.5rem;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.features .icon {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-bottom: 0.9rem;
+  border-radius: 14px;
+  background: var(--violet-soft);
+  color: var(--mark);
+}
+.features .icon svg {
+  width: 1.4rem;
+  height: 1.4rem;
+}
+.features h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.35rem;
+}
+.features p {
+  margin: 0;
+  color: var(--text-dim);
+}
+
 /* Fair-play list */
 .fair {
   display: grid;
